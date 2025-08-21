@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My TODO App</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="main_todo">
+      <div class="container">
+        <div class="todo_wrapper">
+          <!-- text content -->
+          <div class="text_content">
+            <h1>My TODO App</h1>
+            <p>Stay organized and get things done</p>
+          </div>
+          <!-- input content -->
+          <div class="input_content d-flex al-center jc-center">
+            <input
+              type="text"
+              id="textInput"
+              placeholder="Add a new todo..."
+              required
+            />
+            <button id="btn"><i class="fa-solid fa-plus"></i></button>
+          </div>
+          <!-- status content -->
+          <div class="status d-flex jc-center">
+            <h2 id="all">All</h2>
+            <h2 id="active">Active <span></span></h2>
+            <h2 id="completed">Completed <span></span></h2>
+          </div>
+          <!-- display section -->
+          <div class="display"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
